@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love To-Do List</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div class="love-container">
+        <span class="love" style="top: 5%; left: 10%; animation-delay: 0s;">💖</span>
+        <span class="love" style="top: 15%; right: 20%; animation-delay: 1s;">✨</span>
+        <span class="love" style="top: 25%; left: 30%; animation-delay: 2s;">💗</span>
+        <span class="love" style="top: 35%; right: 5%; animation-delay: 3s;">💖</span>
+        <span class="love" style="top: 45%; left: 50%; animation-delay: 4s;">⭐</span>
+        <span class="love" style="top: 55%; right: 40%; animation-delay: 5s;">💗</span>
+        <span class="love" style="top: 65%; left: 20%; animation-delay: 1.5s;">💖</span>
+        <span class="love" style="top: 75%; right: 30%; animation-delay: 2.5s;">✨</span>
+        <span class="love" style="top: 85%; left: 60%; animation-delay: 3.5s;">💗</span>
+        <span class="love" style="top: 10%; right: 50%; animation-delay: 4.5s;">💖</span>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>💞 Task List 💞</h1>
+            <p class="date-time" id="dateTime"></p>
+        </header>
+
+        <div class="todo-container">
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="taskInput" class="input-label">📝 Task Description</label>
+                    <input type="text" id="taskInput" placeholder="What needs to be done? 💖" />
+                </div>
+                <div class="input-group">
+                    <label for="taskTime" class="input-label">⏰ Deadline (Optional)</label>
+                    <input type="datetime-local" id="taskTime" title="Set a deadline for this task" />
+                </div>
+                <button id="addBtn" class="add-btn">
+                    <span>➕ Add Task</span>
+                </button>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">All Tasks</button>
+                <button class="filter-btn" data-filter="active">Active</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <ul id="todoList" class="todo-list"></ul>
+
+            <div class="stats">
+                <span id="taskCount">0 tasks remaining</span>
+                <button id="clearCompleted" class="clear-btn">Clear Completed</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>
