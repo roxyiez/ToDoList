@@ -54,6 +54,44 @@
                 <button id="clearCompleted" class="clear-btn">Clear Completed</button>
             </div>
         </div>
+
+        <!-- Notes Section -->
+        <div class="notes-container">
+            <header class="notes-header">
+                <h2>📝 My Notes 📝</h2>
+                <p class="notes-subtitle">Capture your thoughts and ideas</p>
+            </header>
+
+            <div class="notes-input-section">
+                <div class="notes-input-wrapper">
+                    <input type="text" id="noteTitle" placeholder="Note title... ✨" class="note-input-title" />
+                    <textarea id="noteContent" placeholder="Write your note here... 💭" class="note-input-content" rows="3"></textarea>
+                </div>
+                <button id="addNoteBtn" class="add-note-btn">
+                    <span>✨ Add Note</span>
+                </button>
+            </div>
+
+            <div class="notes-tabs">
+                <button class="notes-tab active" data-tab="active-notes">📌 Active Notes</button>
+                <button class="notes-tab" data-tab="archived-notes">📦 Archive</button>
+            </div>
+
+            <div class="notes-content">
+                <div id="activeNotes" class="notes-list active-tab"></div>
+                <div id="archivedNotes" class="notes-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">📦</div>
+                        <p>No archived notes yet</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="notes-stats">
+                <span id="notesCount">0 active notes</span>
+                <button id="clearArchived" class="clear-archived-btn">🗑️ Clear Archive</button>
+            </div>
+        </div>
     </div>
 
     <script src="../js/app.js"></script>
